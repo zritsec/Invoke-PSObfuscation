@@ -258,3 +258,8 @@ As I mentioned before, this isn’t a new concept. Take one of your own scripts,
 ## Resources
 1. https://docs.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Core/About/about_PowerShell_exe?view=powershell-5.1
 2. https://www.sans.org/cyber-security-summit/archives/file/summit-archive-1528488611.pdf
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — commercial virtualization/obfuscation for PowerShell you **own** and distribute (contrasts with training repos). [VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension).
+
